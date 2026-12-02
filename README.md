@@ -4,7 +4,7 @@
 
 Student from Dhaka, Bangladesh. I build things for Bangladesh — in Bangla, for Bangladeshi users.
 
-## What I'm building now
+## Projects
 
 - **Chithi** — hand-delivered letters for all of Bangladesh — [live](https://chithi-xi.vercel.app/) · [code](https://github.com/t4sn33m-s4h4t/Chithi)
 - **Khela Hobe!** — a Bangladesh politics card game, plus a full online TCG with ranked play and card-snatching — [live](https://khela-hobe-eight.vercel.app/) · [code](https://github.com/t4sn33m-s4h4t/Khela-Hobe)
@@ -13,8 +13,6 @@ Student from Dhaka, Bangladesh. I build things for Bangladesh — in Bangla, for
 - **Khelakosh** — 45 traditional village games of Bangladesh, in Bangla — [live](https://khelakosh.vercel.app/) · [code](https://github.com/t4sn33m-s4h4t/Khelakosh)
 - **Monopoly Bangladesh** — Dhaka-places Monopoly with all 8 divisions — [live](https://monopoly-theta-nine.vercel.app/) · [code](https://github.com/t4sn33m-s4h4t/Monopoly)
 - **Tasneem AI Assistant** — my personal Telegram / Messenger bot: prayer tracking, news digests, reminders, notes
-
-## Earlier work
 
 - **Back2You** — lost-and-found app with a Gemini AI trust score and real-time chat — [code](https://github.com/t4sn33m-s4h4t/Back2You-Backend)
 - **BuildEase** — building management system with Stripe payments and JWT auth — [live](https://buildease-rho.vercel.app/)
