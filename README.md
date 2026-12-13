@@ -12,8 +12,7 @@ Student from Dhaka, Bangladesh. I build things for Bangladesh — in Bangla, for
 - **E-Saloon** — salon queue system for Dhaka — [live](https://e-saloon.vercel.app/) · [code](https://github.com/t4sn33m-s4h4t/E-Saloon)
 - **Khelakosh** — 45 traditional village games of Bangladesh, in Bangla — [live](https://khelakosh.vercel.app/) · [code](https://github.com/t4sn33m-s4h4t/Khelakosh)
 - **Monopoly Bangladesh** — Dhaka-places Monopoly with all 8 divisions — [live](https://monopoly-theta-nine.vercel.app/) · [code](https://github.com/t4sn33m-s4h4t/Monopoly)
-- **Tasneem AI Assistant** — my personal Telegram / Messenger bot: prayer tracking, news digests, reminders, notes
-
+- **Tasneem AI Assistant** — my personal Telegram / Messenger bot: prayer tracking, news digests, reminders, notes — [Telegram](https://t.me/TasneemPersonalAI_bot)
 - **Back2You** — lost-and-found app with a Gemini AI trust score and real-time chat — [code](https://github.com/t4sn33m-s4h4t/Back2You-Backend)
 - **BuildEase** — building management system with Stripe payments and JWT auth — [live](https://buildease-rho.vercel.app/)
 
