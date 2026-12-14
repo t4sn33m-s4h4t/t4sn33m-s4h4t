@@ -1,4 +1,4 @@
-![Banner](banner-theme-light.png)
+![Banner](banner-theme-gradient.png)
 
 # Tasneem Sahat
 
